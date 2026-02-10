@@ -1,0 +1,4 @@
+<Solution>
+  <Folder Name="/dockers/" />
+  <Project Path="RabbitSample/RabbitSample.csproj" />
+</Solution>

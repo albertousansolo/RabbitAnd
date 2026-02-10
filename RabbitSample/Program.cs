@@ -64,7 +64,7 @@ var busControl = Bus.Factory.CreateUsingRabbitMq(cfg =>
     {
         e.Handler<TestMessage>(context =>
         {
-            using var activity = activitySource.StartActivity("consume message", ActivityKind.Consumer);
+            using var activity = activitySource.StartActivity("consume message", ActivityKind.Cons  umer);
             activity?.SetTag("message.text", context.Message.Text);
             activity?.SetTag("message.timestamp", context.Message.Timestamp);
 
